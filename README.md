@@ -1,5 +1,14 @@
 # Modular-Desk-Organiser Ecosystem
 ## View the ecosystem CAD in OnShape: https://cad.onshape.com/documents/429747f9757c57873ff95310/w/3f4a2ccc807f5aa885008879/e/b0ca12297dd04eca3c55a124?renderMode=0&uiState=6b264ed6901614543c990963
+## Setup and usage
+To use this ecosystem of models, I'd suggest first printing MDO-1B (which stands for Modular Desk Organiser V1 Base), which can be done simply by downloading the STEP file for it in this Github, using any online converter to attain the format your 3D printer uses.
+Next, I'd suggest printing both MDO-1A-1a and b, which are generally for pens and whatever various items you may have on your desk. Again, generally:
+
+1. Download STEP file of whatever component you want in this Github Repo
+2. Convert STEP file to whatever file you need for your 3D printer
+3. Print with whatever procedure your 3D printer uses
+
+## Description/images
 This ecosystem was built in OnShape made to be 3d printed, featuring:
 - MDO-1B: A base designed to hold books future-proofed with 4 modular jigsaw-like attachment ports for future extensions of the design and rectangular peg holes for extensions:
   <img width="1587" height="999" alt="Screenshot 2026-12-19 at 6 56 18 pm" src="https://github.com/user-attachments/assets/5eeb34e4-90e9-474f-801b-a11fb89db15e" />
