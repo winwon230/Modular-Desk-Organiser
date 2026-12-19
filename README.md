@@ -13,16 +13,16 @@ Note: for Bambu Lab printers at least, I'd recommend lowering the infill to arou
 
 ## Description/images
 This ecosystem was built in OnShape made to be 3d printed, featuring:
-- MDO-1B: A base designed to hold books future-proofed with 4 modular jigsaw-like attachment ports for future extensions of the design and rectangular peg holes for extensions (250x250x100 mm):
+- **MDO-1B**: A base designed to hold books future-proofed with 4 modular jigsaw-like attachment ports for future extensions of the design and rectangular peg holes for extensions (250x250x100 mm):
   <img width="1587" height="999" alt="Screenshot 2026-12-19 at 6 56 18 pm" src="https://github.com/user-attachments/assets/5eeb34e4-90e9-474f-801b-a11fb89db15e" />
   <img width="1133" height="1027" alt="Screenshot 2026-12-19 at 6 57 03 pm" src="https://github.com/user-attachments/assets/003b3b67-2947-4a71-9307-c207edee604b" />
 
-- MDO-1A-1a/b: A front attachment for the base **designed to hold** 6 assorted pens, a rubber (eraser), and/or other miscellaneous items such as earbuds:
+- **MDO-1A-1a/b**: A front attachment for the base **designed to hold** 6 assorted pens, a rubber (eraser), and/or other miscellaneous items such as earbuds:
   <img width="1177" height="985" alt="Screenshot 2026-12-19 at 6 59 55 pm" src="https://github.com/user-attachments/assets/b956914b-9bf7-4261-b057-f4320608a82e" />
   <img width="1237" height="822" alt="Screenshot 2026-12-19 at 7 00 36 pm" src="https://github.com/user-attachments/assets/96b160cd-2c54-4ba9-ae77-8b511b9c7b27" />
   <img width="784" height="642" alt="Screenshot 2026-12-19 at 7 03 52 pm" src="https://github.com/user-attachments/assets/0caeb360-0798-4035-8500-e5df7f6e1fe9" />
 
-- MDO-1A-2: A 'cup holder' style attachment designed to spec for my PuniLabo standing pencil case:
+- **MDO-1A-2**: A 'cup holder' style attachment designed to spec for my PuniLabo standing pencil case:
   <img width="1118" height="913" alt="Screenshot 2026-12-19 at 7 14 07 pm" src="https://github.com/user-attachments/assets/d305c057-39f6-49bf-9543-bdcc3ccfa69b" />
   <img width="1000" height="1000" alt="LHA7712YS_lihit_lab_cute_animal_pencil_case_with_stand_yellow_squirrel" src="https://github.com/user-attachments/assets/01811872-5c8e-4044-bc6f-f9261d78f7c1" />
 
