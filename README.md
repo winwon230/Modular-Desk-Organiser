@@ -8,9 +8,11 @@ Next, I'd suggest printing both MDO-1A-1a and b, which are generally for pens an
 2. Convert STEP file to whatever file you need for your 3D printer
 3. Print with whatever procedure your 3D printer uses
 
+Note: for Bambu Lab printers at least, I'd recommend lowering the infill to around 6-8%, and using the 'adaptive cubic' infill option, along with 2.8mm layer height so it prints quicker and doesn't gobble all your filament. For me, the base used ~530g of filament.
+
 ## Description/images
 This ecosystem was built in OnShape made to be 3d printed, featuring:
-- MDO-1B: A base designed to hold books future-proofed with 4 modular jigsaw-like attachment ports for future extensions of the design and rectangular peg holes for extensions:
+- MDO-1B: A base designed to hold books future-proofed with 4 modular jigsaw-like attachment ports for future extensions of the design and rectangular peg holes for extensions (250x250x100 mm):
   <img width="1587" height="999" alt="Screenshot 2026-12-19 at 6 56 18 pm" src="https://github.com/user-attachments/assets/5eeb34e4-90e9-474f-801b-a11fb89db15e" />
   <img width="1133" height="1027" alt="Screenshot 2026-12-19 at 6 57 03 pm" src="https://github.com/user-attachments/assets/003b3b67-2947-4a71-9307-c207edee604b" />
 
