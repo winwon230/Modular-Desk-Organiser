@@ -1,4 +1,5 @@
 # Modular-Desk-Organiser Ecosystem
+## View the ecosystem CAD in OnShape: https://cad.onshape.com/documents/429747f9757c57873ff95310/w/3f4a2ccc807f5aa885008879/e/b0ca12297dd04eca3c55a124?renderMode=0&uiState=6b264ed6901614543c990963
 This ecosystem was built in OnShape made to be 3d printed, featuring:
 - MDO-1B: A base designed to hold books future-proofed with 4 modular jigsaw-like attachment ports for future extensions of the design and rectangular peg holes for extensions:
   <img width="1587" height="999" alt="Screenshot 2026-12-19 at 6 56 18 pm" src="https://github.com/user-attachments/assets/5eeb34e4-90e9-474f-801b-a11fb89db15e" />
